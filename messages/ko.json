@@ -1,0 +1,179 @@
+{
+  "Nav": {
+    "about": "소개",
+    "education": "학력",
+    "experience": "경력",
+    "activities": "활동",
+    "skills": "기술",
+    "contact": "연락처"
+  },
+  "Hero": {
+    "greeting": "안녕하세요, 저는",
+    "name": "정소연",
+    "nameEn": "Soyeon Chung",
+    "major": "Telecommunications",
+    "description": "이벤트 프로모션, 콘텐츠 전략, 오디언스 참여에 열정을 가진 마케팅 중심의 커뮤니케이터입니다. 창의성과 전략을 연결하여 임팩트 있는 경험을 만들어갑니다.",
+    "resumeBtn": "이력서 다운로드",
+    "contactBtn": "연락하기"
+  },
+  "About": {
+    "title": "About Me",
+    "description": "Penn State에서 텔레커뮤니케이션을 전공하며 마케팅, 이벤트 기획, 콘텐츠 제작에 깊은 열정을 가지고 있습니다. 대규모 문화 페스티벌 프로모션을 이끌고 다양한 학생 단체의 소셜 미디어를 관리하는 등, 창의성과 전략적 커뮤니케이션이 만나는 지점에서 성장하고 있습니다. 다양한 오디언스에게 공감을 주는 메시지를 만들고, 아이디어를 실제 경험으로 전환하는 도전에 몰두하고 있습니다.",
+    "keywords": ["콘텐츠 전략", "이벤트 마케팅", "소셜 미디어", "라이브 프로덕션", "크로스펑셔널 리더십"]
+  },
+  "Education": {
+    "title": "Education",
+    "items": [
+      {
+        "school": "Pennsylvania State University, University Park, PA",
+        "degree": "텔레커뮤니케이션학 문학사 (B.A.)",
+        "period": "2022.8 – 2026.12 (졸업 예정)",
+        "description": "미디어 전략, 콘텐츠 제작, 디지털 커뮤니케이션에 중점을 두고 텔레커뮤니케이션을 전공하고 있습니다."
+      }
+    ]
+  },
+  "Experience": {
+    "title": "Experience",
+    "galleryLabel": "활동 갤러리",
+    "items": [
+      {
+        "company": "Krazy About Korea Festival",
+        "role": "이벤트 마케팅 리드",
+        "period": "2024.04 – 현재",
+        "description": "연간 문화 페스티벌의 마케팅을 주도하며, 후원 유치, 프로모션, 크로스펑셔널 이벤트 실행을 담당하고 있습니다.",
+        "achievements": [
+          "이벤트 프로모션 및 스폰서십 활동에 기여하여 $20K 이상의 펀딩 확보 지원",
+          "600명 이상이 참석하는 연간 문화 페스티벌의 마케팅 이니셔티브 주도",
+          "이벤트 참여율과 인게이지먼트를 높이기 위한 오디언스 중심의 메시지 및 콘텐츠 전략 개발",
+          "광고, 미디어, 운영팀 등 50명 이상의 스태프를 조율하여 크로스펑셔널 이벤트 전략 실행"
+        ]
+      },
+      {
+        "company": "Cinematography, Streaming Team (Prof. Sam Richards)",
+        "role": "프로덕션 팀원",
+        "period": "2024.08 – 현재",
+        "description": "Penn State 최대 수업 중 하나의 멀티 카메라 프로덕션 및 실시간 스트리밍을 지원하고 있습니다.",
+        "achievements": [
+          "700–800명의 라이브 참여자를 조율하며 멀티 카메라 프로덕션 및 실시간 스트리밍 지원",
+          "구독자 455K 이상, 총 조회수 230M 이상의 YouTube 채널 성장에 기여",
+          "빠른 템포의 실시간 프로덕션 환경에서 고품질 라이브 콘텐츠 제공"
+        ]
+      },
+      {
+        "company": "Teaching Materials Assistant (Prof. Na-Young Ryu)",
+        "role": "디자인 & 콘텐츠 어시스턴트",
+        "period": "2024.08 – 2024.12",
+        "description": "학술 프레젠테이션 자료를 재디자인하여 명확성, 시각적 매력, 오디언스 참여도를 향상시켰습니다.",
+        "achievements": [
+          "현대적 비주얼 디자인과 콘텐츠 구조화 원칙을 적용하여 학술 프레젠테이션 자료 재디자인",
+          "복잡한 정보를 시각적으로 직관적이고 접근성 높은 콘텐츠로 변환",
+          "콘텐츠 구조와 레이아웃을 개선하여 명확성과 오디언스 인게이지먼트 향상"
+        ]
+      },
+      {
+        "company": "Research Assistant (Prof. Na-Young Ryu)",
+        "role": "학부 연구조교",
+        "period": "2024.03 – 2024.08",
+        "description": "AI 챗봇 플랫폼에 대한 경쟁 분석 및 설문 기반 연구를 수행했습니다.",
+        "achievements": [
+          "제품 포지셔닝 및 전략적 의사결정을 지원하기 위한 AI 챗봇 플랫폼 경쟁 분석 수행",
+          "사용자 인터랙션 데이터를 수집·분석하기 위한 설문 기반 연구 설계 및 관리",
+          "슬라이드 콘텐츠를 재구성하여 시각적 명확성과 정보의 논리적 흐름 개선",
+          "비주얼 일관성과 레이아웃 디자인을 강화하여 프레젠테이션 자료의 효과 향상"
+        ]
+      }
+    ]
+  },
+  "Activities": {
+    "title": "Activities",
+    "items": [
+      {
+        "organization": "Infinite Challenge (PIC)",
+        "role": "운영진 (E-Board)",
+        "period": "2026.01 – 현재",
+        "current": true
+      },
+      {
+        "organization": "The Bridge Initiative (TBI)",
+        "role": "회장",
+        "period": "2025.01 – 현재",
+        "current": true
+      },
+      {
+        "organization": "TAGO App Project",
+        "role": "마케팅 리드",
+        "period": "2025.01 – 현재",
+        "current": true
+      },
+      {
+        "organization": "Korean Band Association (KBA)",
+        "role": "보컬 & 마케팅/SNS 리드",
+        "period": "2025.01 – 현재",
+        "current": true
+      },
+      {
+        "organization": "Student Org for Sustainable Development Goals (SOS)",
+        "role": "마케팅 리드",
+        "period": "2024.08 – 2025.01",
+        "current": false
+      },
+      {
+        "organization": "Start Up Club (PLO)",
+        "role": "마케팅 팀 리드",
+        "period": "2024.01 – 2025.01",
+        "current": false
+      },
+      {
+        "organization": "Korean Golf Club (KGC)",
+        "role": "마케팅 팀 리드",
+        "period": "2024.01 – 2025.01",
+        "current": false
+      },
+      {
+        "organization": "International Student Organization (KIO)",
+        "role": "마케팅 & SNS 리드",
+        "period": "2023.01 – 2024.08",
+        "current": false
+      }
+    ]
+  },
+  "Skills": {
+    "title": "Skills",
+    "categories": [
+      {
+        "name": "콘텐츠 & 소셜 미디어",
+        "items": ["콘텐츠 제작", "소셜 미디어 관리", "인스타그램 관리", "콘텐츠 기획", "숏폼 영상 (릴스/쇼츠)"]
+      },
+      {
+        "name": "이벤트 & 프로덕션",
+        "items": ["이벤트 기획", "라이브 방송"]
+      },
+      {
+        "name": "리서치 & 분석",
+        "items": ["리서치 분석", "설문 설계", "경쟁 분석"]
+      },
+      {
+        "name": "디자인 툴",
+        "items": ["Canva", "CapCut", "Adobe Express"]
+      },
+      {
+        "name": "협업",
+        "items": ["크로스펑셔널 협업", "팀 코디네이션", "프로젝트 관리"]
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Contact",
+    "description": "협업이나 궁금한 점이 있으시면 편하게 연락주세요.",
+    "email": "soyeonj246@gmail.com",
+    "phone": "(814)-400-2182",
+    "linkedin": "linkedin.com/in/soyeon-chung-a36a46382",
+    "formName": "이름",
+    "formEmail": "이메일",
+    "formMessage": "메시지",
+    "formSubmit": "보내기",
+    "formNamePlaceholder": "이름을 입력하세요",
+    "formEmailPlaceholder": "이메일을 입력하세요",
+    "formMessagePlaceholder": "메시지를 입력하세요"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "Nav": {
+    "about": "About",
+    "education": "Education",
+    "experience": "Experience",
+    "activities": "Activities",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "greeting": "Hello, I'm",
+    "name": "Soyeon Chung",
+    "nameEn": "정소연",
+    "major": "Telecommunications",
+    "description": "A marketing-driven communicator passionate about event promotion, content strategy, and audience engagement. Bridging creativity and strategy to deliver impactful experiences.",
+    "resumeBtn": "Download Resume",
+    "contactBtn": "Get in Touch"
+  },
+  "About": {
+    "title": "About Me",
+    "description": "I'm a Telecommunications major at Penn State with a deep passion for marketing, event planning, and content creation. From leading large-scale cultural festival promotions to managing social media for multiple student organizations, I thrive at the intersection of creativity and strategic communication. I'm driven by the challenge of crafting compelling messages that resonate with diverse audiences and turning ideas into impactful, real-world experiences.",
+    "keywords": ["Content Strategy", "Event Marketing", "Social Media", "Live Production", "Cross-functional Leadership"]
+  },
+  "Education": {
+    "title": "Education",
+    "items": [
+      {
+        "school": "Pennsylvania State University, University Park, PA",
+        "degree": "Bachelor of Arts in Telecommunications",
+        "period": "Aug 2022 – Dec 2026 (Expected)",
+        "description": "Studying telecommunications with a focus on media strategy, content production, and digital communication."
+      }
+    ]
+  },
+  "Experience": {
+    "title": "Experience",
+    "galleryLabel": "Moments & Memories",
+    "items": [
+      {
+        "company": "Krazy About Korea Festival",
+        "role": "Event Marketing Lead",
+        "period": "Apr 2024 – Present",
+        "description": "Leading marketing initiatives for an annual cultural festival, driving sponsorship, promotion, and cross-functional event execution.",
+        "achievements": [
+          "Contributed to event promotion and sponsorship efforts, helping secure $20K+ in funding",
+          "Drove marketing initiatives for an annual cultural festival attracting 600+ attendees",
+          "Developed audience-focused messaging and content strategies to increase event participation and engagement",
+          "Coordinated 50+ staff across advertising, media, and operations teams to execute cross-functional event strategy"
+        ]
+      },
+      {
+        "company": "Cinematography, Streaming Team (Prof. Sam Richards)",
+        "role": "Production Team Member",
+        "period": "Aug 2024 – Present",
+        "description": "Supporting multi-camera production and real-time streaming for one of Penn State's largest classes.",
+        "achievements": [
+          "Supported multi-camera production and real-time streaming, coordinating 700–800 live participants",
+          "Contributed to the growth of a YouTube channel with over 455K subscribers and 230M+ total views",
+          "Delivered high-quality live content in a fast-paced, real-time production environment"
+        ]
+      },
+      {
+        "company": "Teaching Materials Assistant (Prof. Na-Young Ryu)",
+        "role": "Design & Content Assistant",
+        "period": "Aug 2024 – Dec 2024",
+        "description": "Redesigned academic presentation materials to improve clarity, visual appeal, and audience engagement.",
+        "achievements": [
+          "Redesigned academic presentation materials by applying modern visual design and content structuring principles",
+          "Transformed complex information into visually intuitive and accessible content",
+          "Improved content structure and layout to enhance clarity and audience engagement"
+        ]
+      },
+      {
+        "company": "Research Assistant (Prof. Na-Young Ryu)",
+        "role": "Undergraduate Researcher",
+        "period": "Mar 2024 – Aug 2024",
+        "description": "Conducted competitive analysis and survey-based research on AI chatbot platforms.",
+        "achievements": [
+          "Conducted competitive analysis of AI chatbot platforms to support product positioning and strategic decision-making",
+          "Designed and managed survey-based research to collect and analyze user interaction data",
+          "Reorganized slide content to improve visual clarity and logical flow of information",
+          "Enhanced visual consistency and layout design to make presentation materials more engaging"
+        ]
+      }
+    ]
+  },
+  "Activities": {
+    "title": "Activities",
+    "items": [
+      {
+        "organization": "Infinite Challenge (PIC)",
+        "role": "E-Board",
+        "period": "Jan 2026 – Present",
+        "current": true
+      },
+      {
+        "organization": "The Bridge Initiative (TBI)",
+        "role": "President",
+        "period": "Jan 2025 – Present",
+        "current": true
+      },
+      {
+        "organization": "TAGO App Project",
+        "role": "Marketing Lead",
+        "period": "Jan 2025 – Present",
+        "current": true
+      },
+      {
+        "organization": "Korean Band Association (KBA)",
+        "role": "Vocalist & Marketing/SNS Lead",
+        "period": "Jan 2025 – Present",
+        "current": true
+      },
+      {
+        "organization": "Student Org for Sustainable Development Goals (SOS)",
+        "role": "Marketing Lead",
+        "period": "Aug 2024 – Jan 2025",
+        "current": false
+      },
+      {
+        "organization": "Start Up Club (PLO)",
+        "role": "Marketing Team Lead",
+        "period": "Jan 2024 – Jan 2025",
+        "current": false
+      },
+      {
+        "organization": "Korean Golf Club (KGC)",
+        "role": "Marketing Team Lead",
+        "period": "Jan 2024 – Jan 2025",
+        "current": false
+      },
+      {
+        "organization": "International Student Organization (KIO)",
+        "role": "Marketing & SNS Lead",
+        "period": "Jan 2023 – Aug 2024",
+        "current": false
+      }
+    ]
+  },
+  "Skills": {
+    "title": "Skills",
+    "categories": [
+      {
+        "name": "Content & Social Media",
+        "items": ["Content Creation", "Social Media Management", "Instagram Management", "Content Planning", "Short-form Video (Reels/Shorts)"]
+      },
+      {
+        "name": "Event & Production",
+        "items": ["Event Planning", "Live Broadcasting"]
+      },
+      {
+        "name": "Research & Analytics",
+        "items": ["Research Analysis", "Survey Design", "Competitive Analysis"]
+      },
+      {
+        "name": "Design Tools",
+        "items": ["Canva", "CapCut", "Adobe Express"]
+      },
+      {
+        "name": "Collaboration",
+        "items": ["Cross-functional Collaboration", "Team Coordination", "Project Management"]
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Contact",
+    "description": "Feel free to reach out for collaborations or any inquiries.",
+    "email": "soyeonj246@gmail.com",
+    "phone": "(814)-400-2182",
+    "linkedin": "linkedin.com/in/soyeon-chung-a36a46382",
+    "formName": "Name",
+    "formEmail": "Email",
+    "formMessage": "Message",
+    "formSubmit": "Send Message",
+    "formNamePlaceholder": "Enter your name",
+    "formEmailPlaceholder": "Enter your email",
+    "formMessagePlaceholder": "Enter your message"
+  }
+}
